@@ -1,0 +1,38 @@
+# Build artifacts
+*.deb
+*.rpm
+*.dmg
+*.exe
+*.msi
+*.AppImage
+*.buildinfo
+*.changes
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.orig
+*.tmp
+*.bak
+
+# Build directories
+build/
+dist/
+*.egg-info/
